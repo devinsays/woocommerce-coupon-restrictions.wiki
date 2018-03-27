@@ -28,13 +28,13 @@ cd wp-content/plugins/woocommerce-coupon-restrictions
 You'll be creating a new database to runs the tests. The contents of the database will be deleted after each run. Use your local database username/password to set up the database.
 
 ```
-/bin/install-wp-tests.sh {dbname} {dbuser} {dbpass}
+bin/install-wp-tests.sh {dbname} {dbuser} {dbpass}
 ```
 
 Example:
 
 ```
-/bin/install-wp-tests.sh wocommerce_test root root
+bin/install-wp-tests.sh wocommerce_test root root
 ```
 
 ### 4. Installs the test dependencies
@@ -45,8 +45,16 @@ composer install
 
 ### 5. Runs the tests
 
+If you have phpunit installed globally, you can just run it from the directory:
+
 ```
 phpunit
+```
+
+Otherwise, you can run the version of phpunit that composer installs:
+
+```
+vendor/phpunit/phpunit/phpunit -c phpunit.xml
 ```
 
 Once the test runs the terminal output how many tests passed/failed. If you have no output, it means the test didn't run properly. In that case, check your PHP logs.
