@@ -9,8 +9,8 @@ If you already have a working WordPress install and just want to install the plu
 ### 1. Create a WordPress install
 
 ```
-mkdir woocommerce.test
-cd woocommerce.test
+mkdir woocommerce
+cd woocommerce
 wp core download
 ```
 
