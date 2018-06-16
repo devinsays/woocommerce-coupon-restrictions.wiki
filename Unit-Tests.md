@@ -34,7 +34,7 @@ bin/install-wp-tests.sh {dbname} {dbuser} {dbpass}
 Example:
 
 ```
-bin/install-wp-tests.sh wocommerce_test root root
+bin/install-wp-tests.sh woocommerce_test root root
 ```
 
 ### 4. Installs the test dependencies
