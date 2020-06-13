@@ -28,13 +28,13 @@ cd wp-content/plugins/woocommerce-coupon-restrictions
 You'll be creating a new database to runs the tests. The contents of the database will be deleted after each run. Use your local database username/password to set up the database.
 
 ```
-bin/install-wp-tests.sh {dbname} {dbuser} {dbpass}
+vendor/bin/install-wp-tests.sh {dbname} {dbuser} {dbpass}
 ```
 
 Example:
 
 ```
-bin/install-wp-tests.sh woocommerce_test root root
+vendor/bin/install-wp-tests.sh woocommerce_test root root
 ```
 
 ### 4. Installs the test dependencies
